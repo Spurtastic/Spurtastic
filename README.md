@@ -1,14 +1,14 @@
 ### Hi, I'm Ashwin 👋
 
-Currently focused on **_[your current focus — e.g. backend dev, data, FDM placement]_**.
+I'm a Monash CS grad currently in FDM Group training, sharpening Java + backend skills while still building Python side-projects on the weekend.
 
 I build small things to learn how the big things work.
 
-**Recent work:**
-- 📁 [Portfolio](https://github.com/Spurtastic/Portfolio) — collected side-projects (Java, Python, web)
-- 🖥️ [Desktop_set_up](https://github.com/Spurtastic/Desktop_set_up) — my Fedora dev-environment bootstrap
-- 📊 _[add a featured project once one is ready to be public]_
+**A few projects worth a look:**
+- 📁 [Portfolio](https://github.com/Spurtastic/Portfolio) — credit-card Spring Boot app, HiveLaw (React/Vite), JiraFormatter, audio-transcription, browser automation
+- 🖥️ [Desktop_set_up](https://github.com/Spurtastic/Desktop_set_up) — my reproducible Windows dev-environment (winget + VS Code extensions)
+- 🌳 [ukkonen-animation](https://github.com/Spurtastic/ukkonen-animation) — interactive visualization of Ukkonen's suffix-tree algorithm (Elm)
 
-**Stack I reach for:** Python, Java, TypeScript, Docker, MySQL.
+**Stack I reach for:** Python, Java (Spring Boot), TypeScript/React, MySQL, Docker, Streamlit.
 
-_[Optional links: portfolio site, LinkedIn, blog]_
+**Currently exploring:** storage benchmarking dashboards (fio + Streamlit), Obsidian-based personal knowledge management.
